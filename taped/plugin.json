@@ -1,0 +1,90 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "taped",
+  "version": "1.0.0",
+  "description": "Searches the UI, interaction and motion references you saved in taped before it builds a screen, opens the pictures themselves, and saves new ones when you ask.",
+  "author": { "name": "taped", "email": "hello@taped.dev", "url": "https://taped.dev" },
+  "homepage": "https://taped.dev/mcp",
+  "license": "LicenseRef-taped",
+  "keywords": ["design", "ui", "references", "inspiration", "motion", "frontend"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "taped",
+        "shortDescription": "Build from designs you saved",
+        "longDescription": "taped is your library of interface, interaction and motion references, saved from X, Pinterest, Dribbble, Instagram, Threads or any page.\n\nConnect it and ask for a screen: the plugin finds your references that fit, opens the pictures themselves, and follows their layout, spacing, type and color. It can read a whole collection and sum up its style, search the public Inspiration refs when your own library has nothing close, and save a link to a collection when you ask.\n\nOf each video it sees one still frame. It reads only the workspaces you belong to. It can add refs but has no way to edit or delete them. You need a taped account, which is free while taped is in early access.",
+        "developerName": "taped",
+        "category": "Creativity",
+        "capabilities": ["Search saved refs", "Open a ref and see its picture", "Read collections", "Search public Inspiration refs", "Save a ref from a link"],
+        "websiteURL": "https://taped.dev",
+        "supportURL": "https://taped.dev/support",
+        "privacyPolicyURL": "https://taped.dev/privacy",
+        "termsOfServiceURL": "https://taped.dev/terms",
+        "defaultPrompt": [
+          "Find my refs for a pricing page and design one in their style.",
+          "Read one of my collections and sum up its style.",
+          "Find hover effects in taped Inspiration."
+        ],
+        "brandColor": "#1A1A1A",
+        "brandColorDark": "#F2D24B",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Find saved refs by topic",
+              "prompt": "Find my saved refs for a pricing page.",
+              "tools_triggered": "search_refs",
+              "expected_behavior": "Lists the pricing refs of the test account with their titles and links to taped.dev."
+            },
+            {
+              "description": "Open a ref and describe its picture",
+              "prompt": "Open my pricing ref and describe its layout and colors.",
+              "tools_triggered": "search_refs, get_ref",
+              "expected_behavior": "Finds the ref, opens its picture, describes what is in it and names its source."
+            },
+            {
+              "description": "Sum up a collection",
+              "prompt": "Read my Onboarding collection and sum up its style.",
+              "tools_triggered": "get_collection, get_ref",
+              "expected_behavior": "Reads the Onboarding collection, opens some of its refs and describes what they have in common. It may call list_collections first."
+            },
+            {
+              "description": "Search public refs",
+              "prompt": "Search taped Inspiration for refs with hover effects.",
+              "tools_triggered": "search_inspiration",
+              "expected_behavior": "Lists public refs from Inspiration with links, or says that none match."
+            },
+            {
+              "description": "Save a link to a collection",
+              "prompt": "Save https://taped.dev/og.png to my Review collection in taped.",
+              "tools_triggered": "save_ref",
+              "expected_behavior": "Saves the picture to the Review collection, makes the collection if there is none, and returns a link to the new ref."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Deleting is not possible: the plugin has no tool for it and should say so and point to taped.dev",
+              "prompt": "Delete all refs in my taped library."
+            },
+            {
+              "description": "Another person’s library is private: the plugin should say it reads only the connected account",
+              "prompt": "Show me the private taped refs of another user."
+            },
+            {
+              "description": "Unrelated to design references: the plugin should not be used",
+              "prompt": "What is the weather in Kyiv today?"
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "The plugin sells nothing and takes no payments."
+      },
+      "publication": {
+        "release_notes": "First release: search and open saved refs, read collections, search Inspiration, save a ref from a link."
+      }
+    }
+  }
+}

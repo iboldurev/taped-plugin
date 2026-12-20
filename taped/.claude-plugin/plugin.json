@@ -1,0 +1,15 @@
+{
+  "name": "taped",
+  "displayName": "taped",
+  "version": "1.0.0",
+  "description": "Searches the UI, interaction and motion references you saved in taped before it builds a screen, opens the pictures themselves, and saves new ones when you ask.",
+  "author": { "name": "taped", "email": "hello@taped.dev", "url": "https://taped.dev" },
+  "homepage": "https://taped.dev/mcp",
+  "license": "LicenseRef-taped",
+  "keywords": ["design", "ui", "references", "inspiration", "motion", "frontend"],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://taped.dev/mcp",
+  "supportUrl": "https://taped.dev/support",
+  "privacyPolicyUrl": "https://taped.dev/privacy",
+  "termsOfServiceUrl": "https://taped.dev/terms"
+}

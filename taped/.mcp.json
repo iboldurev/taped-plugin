@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "taped": {
+      "type": "http",
+      "url": "https://taped.dev/mcp"
+    }
+  }
+}

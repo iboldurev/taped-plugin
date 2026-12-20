@@ -1,0 +1,12 @@
+{
+  "name": "taped",
+  "description": "The taped plugin: your saved UI, interaction and motion references for your agent",
+  "owner": { "name": "taped", "email": "hello@taped.dev" },
+  "plugins": [
+    {
+      "name": "taped",
+      "source": "./taped",
+      "description": "Searches the UI and motion references you saved in taped before it builds a screen, and saves new ones."
+    }
+  ]
+}
