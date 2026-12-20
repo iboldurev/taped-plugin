@@ -7,7 +7,7 @@
   "homepage": "https://taped.dev/mcp",
   "license": "LicenseRef-taped",
   "keywords": ["design", "ui", "references", "inspiration", "motion", "frontend"],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://taped.dev/mcp",
   "supportUrl": "https://taped.dev/support",
   "privacyPolicyUrl": "https://taped.dev/privacy",
