@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "taped": {
-      "type": "streamable-http",
-      "url": "https://taped.dev/mcp"
-    }
-  }
-}

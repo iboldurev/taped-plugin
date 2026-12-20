@@ -1,8 +1,8 @@
 # The taped plugin
 
-[![taped: design refs your agent can read](promo.png)](https://taped.dev)
+[![taped: design refs your agent can read](https://taped.dev/og.png)](https://taped.dev)
 
-Lets Claude Code, Claude, ChatGPT and Codex look through the interface references you saved in [taped](https://taped.dev) before they build a screen. What it does and what it can see: [taped/README.md](taped/README.md).
+Lets Claude Code and Claude look through the interface references you saved in [taped](https://taped.dev) before they build a screen. What it does and what it can see: [taped/README.md](taped/README.md).
 
 ## Claude Code
 
@@ -13,13 +13,9 @@ Lets Claude Code, Claude, ChatGPT and Codex look through the interface reference
 
 Then run `/mcp`, pick taped and approve it in your browser.
 
-## Codex
+## ChatGPT and Codex
 
-```
-codex plugin marketplace add iboldurev/taped-plugin
-```
-
-Then open `/plugins` in Codex and install taped.
+The same plugin is on its way to OpenAI's plugin directory. Until then, connect taped by its address: [taped.dev/mcp](https://taped.dev/mcp).
 
 ## Links
 
