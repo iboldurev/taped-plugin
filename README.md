@@ -1,5 +1,7 @@
 # The taped plugin
 
+[![taped: design refs your agent can read](promo.png)](https://taped.dev)
+
 Lets Claude Code, Claude, ChatGPT and Codex look through the interface references you saved in [taped](https://taped.dev) before they build a screen. What it does and what it can see: [taped/README.md](taped/README.md).
 
 ## Claude Code
@@ -18,3 +20,9 @@ codex plugin marketplace add iboldurev/taped-plugin
 ```
 
 Then open `/plugins` in Codex and install taped.
+
+## Links
+
+- [taped.dev](https://taped.dev): the library itself, free while in early access
+- [taped.dev/mcp](https://taped.dev/mcp): connect any other agent by address
+- [Support](https://taped.dev/support) · [Privacy](https://taped.dev/privacy) · [Terms](https://taped.dev/terms)
