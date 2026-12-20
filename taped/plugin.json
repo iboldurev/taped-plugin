@@ -12,7 +12,7 @@
       "interface": {
         "displayName": "taped",
         "shortDescription": "Build from designs you saved",
-        "longDescription": "taped is your library of interface, interaction and motion references, saved from X, Pinterest, Dribbble, Instagram, Threads or any page.\n\nConnect it and ask for a screen: the plugin finds your references that fit, opens the pictures themselves, and follows their layout, spacing, type and color. It can read a whole collection and sum up its style, search the public Inspiration refs when your own library has nothing close, and save a link to a collection when you ask.\n\nOf each video it sees one still frame. It reads only the workspaces you belong to. It can add refs but has no way to edit or delete them. You need a taped account, which is free while taped is in early access.",
+        "longDescription": "taped is your library of interface, interaction and motion references, saved from X, Pinterest, Dribbble, Instagram, Threads or any page.\n\nConnect it and ask for a screen: the plugin finds your references that fit, opens the pictures themselves, and follows their layout, spacing, type and color. It can read a whole collection and sum up its style, search the public Inspiration refs when your own library has nothing close, and save a link to a collection when you ask.\n\nOf each video it sees one still frame. It reads only the workspaces you belong to. It can add refs but has no way to edit or delete them. You need a taped account.",
         "developerName": "taped",
         "category": "Creativity",
         "capabilities": ["Search saved refs", "Open a ref and see its picture", "Read collections", "Search public Inspiration refs", "Save a ref from a link"],
