@@ -1,7 +1,7 @@
 {
   "name": "taped",
   "displayName": "taped",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Searches the UI, interaction and motion references you saved in taped before it builds a screen, opens the pictures themselves, and saves new ones when you ask.",
   "author": { "name": "taped", "email": "hello@taped.dev", "url": "https://taped.dev" },
   "homepage": "https://taped.dev/mcp",

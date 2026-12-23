@@ -17,7 +17,7 @@ taped holds pictures and videos of interfaces the user saved because they like t
 
 4. Open the two to four best matches with `get_ref`. Titles are not enough: the picture is the reference.
 5. Read the notes. They say what the user liked about it, and they win over your own reading.
-6. A video comes as one still frame. Do not describe motion you have not seen: go by the title and notes, and ask when it matters.
+6. A video comes as frames in order with their times: compare neighbours to see what moves, when and how fast. Easing between two frames is your guess, so say so. If only a still came, do not describe motion you have not seen: go by the title and notes, and ask when it matters.
 
 ## Build
 

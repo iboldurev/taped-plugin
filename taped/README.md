@@ -6,7 +6,7 @@ Your agent looks at the interfaces you saved before it builds one.
 
 ## What it does
 
-- Searches your refs and opens the pictures themselves, not only their titles. Of a video it sees one still frame.
+- Searches your refs and opens the pictures themselves, not only their titles. Of a video it sees up to 16 frames in order, each with its time.
 - Reads a whole collection, for example to sum up its style before work starts.
 - Searches the public refs in Inspiration when your library has nothing close.
 - Saves a link to a collection when you ask.
